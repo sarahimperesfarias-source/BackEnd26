@@ -13,3 +13,8 @@ function multiplicacao(g,y,u){
 return g*y*u
 }
 console.log(multiplicacao(5,10,20));
+
+function divisao(a,b,c){
+return a/b/c     
+}
+console.log(divisao(50,2,4))
